@@ -1,6 +1,8 @@
 # todo-tracker
 A simple to-do tracker with basic text-editing functionality and the ability to archive completed tasks. Made with AI assistance. Probably only useful to me!
 
+(Keep in mind that although I used AI to help me make the program, the documentation is fully hand-crafted by *me*.)
+
 ## Overview
 ### Who it's for
 Keep in mind this obviously can't be used as a professional, collaborative task-tracking tool. There are probably enterprise solutions already suited to that.
@@ -69,6 +71,18 @@ If you have an icon image you would like to use for the executable, you can add 
 The executable will be output to the directory `dist/todo_tracker/todo_tracker`
 
 Note that the program data (a JSON file) will be created once you run the program the first time.
+
+### .gitignore
+
+Might want to add these to a .gitignore
+```
+.gitignore
+todo_venv
+dist
+build
+todo_data.json
+todo_tracker.spec
+```
 
 
 # Usage Guide
